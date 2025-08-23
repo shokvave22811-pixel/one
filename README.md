@@ -12,7 +12,6 @@
     <div id="main">
         <h1>Онлайн магазин</h1>
         <p>hueta chto u nego</p>
-        <p>изменил</p>
         <button id="buy">купить</button>
     </div>
 </body>
