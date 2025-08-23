@@ -1,16 +1,14 @@
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-</head>
-<body>
-    <div id="main">
-        <h1>Онлайн магазин</h1>
-        <p>hueta chto u nego</p>
-        <button id="buy">купить</button>
-    </div>
-</body>
-</html>
+from aiogram import Bot, Dispatcher, executor, types
+from  aiogram.types.webhook_info import WebhookInfo
+
+bot = Bot('8404030282:AAEQtHv7SnZiEGbH_9PHuHSse5CdJyX7mXc')
+dp = Dispatcher(bot)
+
+@dp.message_handler(commands=['start'])
+async def start(message: types.Message):
+    markup = types.ReplyKeyboardMarkup()
+    markup.add(types.KeyboardButton('открыть веб страницу', web_app=WebhookInfo(url='https://shokvave22811-pixel.github.io/fhrdthtdh/')))
+    await message.answer('привет, мой друг ', reply_markup= markup)
+
+executor.start_polling(dp)
 
